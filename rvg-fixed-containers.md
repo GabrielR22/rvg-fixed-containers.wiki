@@ -28,5 +28,7 @@ In all cases (atm), classes use std::array for the data storage.
 Both support for range loops.
 > Iterators have in mind the empty elements on the spare class and will skip those.
 
-# OBS:\
+# Maps:
+**todo**
 **MAPS HAVE A FIND/DELETE/ERASE IMPLEMENTATION**
+
