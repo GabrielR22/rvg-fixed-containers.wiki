@@ -29,6 +29,6 @@ Both support for range loops.
 > Iterators have in mind the empty elements on the spare class and will skip those.
 
 # Maps:
-**todo**
+**todo**\
 **MAPS HAVE A FIND/DELETE/ERASE IMPLEMENTATION**
 
